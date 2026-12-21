@@ -1,0 +1,10 @@
+name: ara3622
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Coast & Harbors Bearing & Waypoint Calculator — works bearings for coastal legs from your own north/east offsets: distance, true and magnetic bearing, pace count (ARA 3622, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3622:
+    main: src/main.cr
